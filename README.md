@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Auditar Skills](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-auditar-skills/guia/)
+[![Auditar Skills](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-auditar-skills/guia/index.html)
 
 > Baseado em [robonuggets/skill-creator-plus](https://github.com/robonuggets/skill-creator-plus) (MIT, RoboNuggets). Todo o crédito do validador, das 46 regras e da skill à RoboNuggets. O ARCKHÉ AI acrescentou a receita, dois scripts e o guia PT/EN/ES.
 
@@ -95,4 +95,4 @@ As 46 regras, com a fonte de cada uma (documentação da Anthropic ou, nas famí
 
 ## Créditos e licença
 
-Baseado em [robonuggets/skill-creator-plus](https://github.com/robonuggets/skill-creator-plus) (MIT, RoboNuggets), feito por [RoboNuggets](https://www.skool.com/robonuggets). Os nomes dos modos de falha usados nas auditorias vêm do "writing-great-skills" de Matt Pocock. Sem vínculo com a Anthropic. Licença MIT, ver [LICENSE](LICENSE) (o texto original da RoboNuggets, mantido). Receita, scripts `relatorio.py` e `hook_validar.py` e guia PT/EN/ES: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-auditar-skills).
+Baseado em [robonuggets/skill-creator-plus](https://github.com/robonuggets/skill-creator-plus) (MIT, RoboNuggets), feito por [RoboNuggets](https://www.skool.com/robonuggets). Os nomes dos modos de falha usados nas auditorias vêm do "writing-great-skills" de Matt Pocock. Sem vínculo com a Anthropic. Licença MIT, ver [LICENSE](LICENSE) (o texto original da RoboNuggets, mantido). Receita, scripts `relatorio.py` e `hook_validar.py` e guia PT/EN/ES: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-auditar-skills/guia/index.html).
