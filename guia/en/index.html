@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Auditar Skills — measure before you rewrite</title>
-<meta name="description" content="ARCKHé AI mirror of skill-creator-plus (MIT, RoboNuggets): validate your Claude Code and Codex skills against 46 rules (most from Anthropic's official docs), with a five-step recipe, a report of the worst ones and a validation hook.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/auditar-skills/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/auditar-skills/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/auditar-skills/guia/es/">
+<meta name="description" content="ARCKHÉ AI mirror of skill-creator-plus (MIT, RoboNuggets): validate your Claude Code and Codex skills against 46 rules (most from Anthropic's official docs), with a five-step recipe, a report of the worst ones and a validation hook.">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-auditar-skills/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-auditar-skills/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-auditar-skills/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -107,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">🔍</span> Auditar Skills</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhe" href="https://linnoff88-dev.github.io" target="_blank" rel="noopener">ARCKHé AI.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-auditar-skills" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://arckhe.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-auditar-skills" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">What it is</a>
@@ -119,7 +120,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/auditar-skills" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-auditar-skills" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -132,27 +133,27 @@
       <p class="lead">46 rules, most from Anthropic's official docs and some from practice, a validator that runs in one second and a five-step recipe to find and fix the skills that fail the most, without touching anything you did not approve.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/auditar-skills" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-auditar-skills" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Audit Skills banner: measure before you rewrite, 46 rules"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Audit Skills banner: measure before you rewrite, 46 rules"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In short</span>
-  <p>Auditar Skills is an open kit to check your agent's skills, the folders with a SKILL.md file that Claude Code and Codex use to do a task the same way every time. It ships skill-creator-plus, a RoboNuggets skill that checks each skill against 46 rules (most from Anthropic's official docs, some from practice), plus a five-step ARCKHé AI recipe: run the validator, take the five worst, generate a report, test with and without the skill and turn on a hook. It is for anyone who already has several skills and does not know which ones are broken. All it needs is Python 3.8 or newer, and no skill changes without your approval.</p>
+  <p>Auditar Skills is an open kit to check your agent's skills, the folders with a SKILL.md file that Claude Code and Codex use to do a task the same way every time. It ships skill-creator-plus, a RoboNuggets skill that checks each skill against 46 rules (most from Anthropic's official docs, some from practice), plus a five-step ARCKHÉ AI recipe: run the validator, take the five worst, generate a report, test with and without the skill and turn on a hook. It is for anyone who already has several skills and does not know which ones are broken. All it needs is Python 3.8 or newer, and no skill changes without your approval.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
   <span class="chip">What it is</span>
   <h2>A mirror with a recipe</h2>
-  <p class="sub">The original skill-creator-plus, plus what ARCKHé AI added for day-to-day use, including a validator that understands skills written in Portuguese and Spanish.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Audit Skills banner: validator, 5 worst, report, with and without, hook, 46 rules" loading="lazy" style="width:100%;display:block"></figure>
+  <p class="sub">The original skill-creator-plus, plus what ARCKHÉ AI added for day-to-day use, including a validator that understands skills written in Portuguese and Spanish.</p>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Audit Skills banner: validator, 5 worst, report, with and without, hook, 46 rules" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>📏 46 rules with sources</h3><p>Most come from Anthropic's official docs (skills guide, Claude Code docs, Fable 5 and Opus 5.5 prompting guide), each with its link; some, such as the NM and LB families, come from the author's practice and are marked as advice. 20 are read-only, judged by the agent.</p></div>
     <div class="card"><h3>⚡ Validator in one second</h3><p><code>validate_skill.py</code> in plain Python, nothing to install. It checks the mechanical side of one skill or a whole folder and gives the file and line of each problem. Read-only; it changes nothing.</p></div>
-    <div class="card"><h3>🧭 ARCKHé AI recipe</h3><p>Five steps so you do not audit everything at once: validator, five worst, report, test with and without, hook. With two new scripts: <code>relatorio.py</code> and <code>hook_validar.py</code>.</p></div>
+    <div class="card"><h3>🧭 ARCKHÉ AI recipe</h3><p>Five steps so you do not audit everything at once: validator, five worst, report, test with and without, hook. With two new scripts: <code>relatorio.py</code> and <code>hook_validar.py</code>.</p></div>
   </div>
 </div></section>
 
@@ -199,7 +200,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Download the repository</h3>
     <p>One folder in your home directory. The next commands run from inside it.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/auditar-skills</span> ~/auditar-skills
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-auditar-skills</span> ~/auditar-skills
 <span class="k">cd</span> ~/auditar-skills</pre>
   </div></div>
 
@@ -220,7 +221,7 @@
   <div class="step"><div class="b">4</div><div>
     <h3>Install the skill and ask for the report</h3>
     <p>AUDIT mode reads the whole skill, marks each rule (pass, fail or n/a) with file and line and only edits what you approve.</p>
-<pre><span class="k">cp -r</span> ~/auditar-skills/skill-creator-plus ~/.claude/skills/   <span class="c"># Codex: ~/.agents/skills/</span>
+<pre><span class="k">cp -r</span> ~/arckhe-auditar-skills/skill-creator-plus ~/.claude/skills/   <span class="c"># Codex: ~/.agents/skills/</span>
 <span class="c"># in Claude Code, in a new session:</span>
 <span class="s">"Audit the formato-curso-v2 skill against Anthropic's rules. Report only, do not edit anything."</span></pre>
   </div></div>
@@ -240,11 +241,11 @@
   <span class="s">"hooks"</span>: { <span class="s">"PostToolUse"</span>: [ {
     <span class="s">"matcher"</span>: <span class="s">"Write|Edit"</span>,
     <span class="s">"hooks"</span>: [ { <span class="s">"type"</span>: <span class="s">"command"</span>,
-      <span class="s">"command"</span>: <span class="s">"python3 ~/auditar-skills/scripts/hook_validar.py"</span>,
+      <span class="s">"command"</span>: <span class="s">"python3 ~/arckhe-auditar-skills/scripts/hook_validar.py"</span>,
       <span class="s">"timeout"</span>: 60 } ]
   } ] }
 }</pre>
-    <p>Test it before turning it on: exit code 0 = no errors, 2 = errors listed. Details in <a href="https://github.com/linnoff88-dev/auditar-skills/blob/main/docs/receita-arckhe.md" target="_blank" rel="noopener">docs/receita-arckhe.md</a> (in Portuguese).</p>
+    <p>Test it before turning it on: exit code 0 = no errors, 2 = errors listed. Details in <a href="https://github.com/linnoff88-dev/arckhe-auditar-skills/blob/main/docs/receita-arckhe.md" target="_blank" rel="noopener">docs/receita-arckhe.md</a> (in Portuguese).</p>
 <pre><span class="k">echo</span> <span class="s">'{"tool_input":{"file_path":"'"$HOME"'/.claude/skills/minha-skill/SKILL.md"}}'</span> \
   | <span class="k">python3</span> scripts/hook_validar.py; <span class="k">echo</span> <span class="s">"exit code: $?"</span></pre>
   </div></div>
@@ -253,7 +254,7 @@
 <section id="exemplos"><div class="wrap">
   <span class="chip">Examples</span>
   <h2>Real output</h2>
-  <p class="sub">Run on copies of four ARCKHé AI skills, in a scratch folder, without touching the originals. The full report is in <a href="https://github.com/linnoff88-dev/auditar-skills/blob/main/examples/relatorio-arckhe.md" target="_blank" rel="noopener">examples/relatorio-arckhe.md</a> (in Portuguese).</p>
+  <p class="sub">Run on copies of four ARCKHÉ AI skills, in a scratch folder, without touching the originals. The full report is in <a href="https://github.com/linnoff88-dev/arckhe-auditar-skills/blob/main/examples/relatorio-arckhe.md" target="_blank" rel="noopener">examples/relatorio-arckhe.md</a> (in Portuguese).</p>
   <div class="grid g2">
     <div class="card"><h3>Validator table</h3>
 <pre>Skill             Errors  Warnings  Notes  Rules
@@ -277,10 +278,10 @@ clima                  0         1      0  DS3</pre></div>
 <section id="roadmap"><div class="wrap">
   <span class="chip">Roadmap</span>
   <h2>Where it is and where it is going</h2>
-  <p class="sub">The mirror follows the original; the recipe grows as it is used on ARCKHé AI's skills.</p>
-  <div class="phase"><div class="tag">Done</div><div class="d"><strong>Mirror + recipe</strong><span>skill-creator-plus in <code>skill-creator-plus/</code>, validator adapted for PT/ES (DS3, ST5 and CT9, with a test), ARCKHé AI recipe, <code>relatorio.py</code>, <code>hook_validar.py</code>, guide and README in PT, EN and ES.</span></div></div>
-  <div class="phase"><div class="tag">Next</div><div class="d"><strong>Run the recipe on ARCKHé AI's skills</strong><span>Starting with formato-curso-v2, video-ia, media-use and the arckheref-* skills. Mechanical fixes first (ST5 contents list, ST4 one level deep).</span></div></div>
-  <div class="phase"><div class="tag">Always</div><div class="d"><strong>Track the original</strong><span>When RoboNuggets updates the rules, the <code>skill-creator-plus/</code> folder is copied again and the ARCKHé AI change to the validator is reapplied.</span></div></div>
+  <p class="sub">The mirror follows the original; the recipe grows as it is used on ARCKHÉ AI's skills.</p>
+  <div class="phase"><div class="tag">Done</div><div class="d"><strong>Mirror + recipe</strong><span>skill-creator-plus in <code>skill-creator-plus/</code>, validator adapted for PT/ES (DS3, ST5 and CT9, with a test), ARCKHÉ AI recipe, <code>relatorio.py</code>, <code>hook_validar.py</code>, guide and README in PT, EN and ES.</span></div></div>
+  <div class="phase"><div class="tag">Next</div><div class="d"><strong>Run the recipe on ARCKHÉ AI's skills</strong><span>Starting with formato-curso-v2, video-ia, media-use and the arckheref-* skills. Mechanical fixes first (ST5 contents list, ST4 one level deep).</span></div></div>
+  <div class="phase"><div class="tag">Always</div><div class="d"><strong>Track the original</strong><span>When RoboNuggets updates the rules, the <code>skill-creator-plus/</code> folder is copied again and the ARCKHÉ AI change to the validator is reapplied.</span></div></div>
 </div></section>
 
 <footer>
@@ -288,8 +289,8 @@ clima                  0         1      0  DS3</pre></div>
     <div class="pill">Python 3.8+</div><div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">MIT</div>
     <p style="margin-top:18px">Based on <a href="https://github.com/robonuggets/skill-creator-plus" target="_blank" rel="noopener">robonuggets/skill-creator-plus</a> (MIT, RoboNuggets). Not affiliated with Anthropic.</p>
     <p>Auditar Skills · recipe and guide in PT/EN/ES ·
-      <a href="https://github.com/linnoff88-dev/auditar-skills">linnoff88-dev/auditar-skills</a> ·
-      <a href="https://linnoff88-dev.github.io">ARCKHé AI.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-auditar-skills">linnoff88-dev/auditar-skills</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-auditar-skills">ARCKHÉ AI.CLUB</a></p>
   </div>
 </footer>
 

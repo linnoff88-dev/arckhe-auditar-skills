@@ -1,4 +1,4 @@
-# Receita ARCKHé AI: auditar as suas skills
+# Receita ARCKHÉ AI: auditar as suas skills
 
 Cinco passos para auditar uma biblioteca de skills (Claude Code ou Codex) sem gastar uma tarde inteira.
 Medir antes de reescrever: o validador diz o que falha e onde; você decide o que corrigir.
@@ -30,7 +30,7 @@ Os IDs (FM, DS, ST, CT, WF, SC, NM, HK, TS, LB) estão explicados em [references
 O validador só lê. Não altera nenhuma skill.
 
 Neste espelho o validador entende skills em português e espanhol ("Use quando…", "## Sumário", a palavra "TODO"
-sem dois-pontos). é a única mudança no código original; detalhes na seção "Mudança ARCKHé AI no validador" do README.
+sem dois-pontos). é a única mudança no código original; detalhes na seção "Mudança ARCKHÉ AI no validador" do README.
 
 ## 2. Pegar as 5 piores
 
@@ -39,14 +39,14 @@ python3 skill-creator-plus/scripts/validate_skill.py --all ~/.claude/skills --js
 python3 scripts/relatorio.py val.json --top 5 > relatorio.md
 ```
 
-`scripts/relatorio.py` (deste espelho ARCKHé AI) ordena por erros, depois avisos, e detalha as N piores agrupando
+`scripts/relatorio.py` (deste espelho ARCKHÉ AI) ordena por erros, depois avisos, e detalha as N piores agrupando
 os achados por regra. Também lê da entrada padrão:
 
 ```bash
 python3 skill-creator-plus/scripts/validate_skill.py --all ~/.claude/skills --json | python3 scripts/relatorio.py - --top 5
 ```
 
-Use `--notas` para incluir as notas (NOTE). Exemplo real, gerado sobre cópias de 4 skills do ARCKHé AI:
+Use `--notas` para incluir as notas (NOTE). Exemplo real, gerado sobre cópias de 4 skills do ARCKHÉ AI:
 [examples/relatorio-arckhe.md](../examples/relatorio-arckhe.md).
 
 Critério alternativo: em vez das 5 com mais erros, as 5 que você mais usa. Skill de terceiro (HyperFrames,
@@ -110,7 +110,7 @@ o Claude Code devolve a lista de erros ao agente, que corrige na mesma hora.
         "hooks": [
           {
             "type": "command",
-            "command": "python3 ~/auditar-skills/scripts/hook_validar.py",
+            "command": "python3 ~/arckhe-auditar-skills/scripts/hook_validar.py",
             "timeout": 60
           }
         ]
@@ -135,4 +135,4 @@ depois que a skill é usada na sessão. A regra HK1 do validador aponta onde iss
 ---
 
 Baseado em [robonuggets/skill-creator-plus](https://github.com/robonuggets/skill-creator-plus) (MIT, RoboNuggets).
-Receita, `relatorio.py` e `hook_validar.py`: ARCKHé AI.CLUB.
+Receita, `relatorio.py` e `hook_validar.py`: ARCKHÉ AI.CLUB.
