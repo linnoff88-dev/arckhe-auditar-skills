@@ -95,4 +95,4 @@ The 46 rules, each with its source (Anthropic's documentation or, for the NM and
 
 ## Credits and license
 
-Based on [robonuggets/skill-creator-plus](https://github.com/robonuggets/skill-creator-plus) (MIT, RoboNuggets), made by [RoboNuggets](https://www.skool.com/robonuggets). The failure-mode names used in audits come from Matt Pocock's "writing-great-skills". Not affiliated with Anthropic. MIT license, see [LICENSE](LICENSE) (RoboNuggets' original text, kept). Recipe, the `relatorio.py` and `hook_validar.py` scripts and the PT/EN/ES guide: [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-auditar-skills).
+Based on [robonuggets/skill-creator-plus](https://github.com/robonuggets/skill-creator-plus) (MIT, RoboNuggets), made by [RoboNuggets](https://www.skool.com/robonuggets). The failure-mode names used in audits come from Matt Pocock's "writing-great-skills". Not affiliated with Anthropic. MIT license, see [LICENSE](LICENSE) (RoboNuggets' original text, kept). Recipe, the `relatorio.py` and `hook_validar.py` scripts and the PT/EN/ES guide: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-auditar-skills).

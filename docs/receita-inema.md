@@ -135,4 +135,4 @@ depois que a skill é usada na sessão. A regra HK1 do validador aponta onde iss
 ---
 
 Baseado em [robonuggets/skill-creator-plus](https://github.com/robonuggets/skill-creator-plus) (MIT, RoboNuggets).
-Receita, `relatorio.py` e `hook_validar.py`: ARCKHÉ AI.CLUB.
+Receita, `relatorio.py` e `hook_validar.py`: ARCKHÉ AI.
