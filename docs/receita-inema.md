@@ -47,7 +47,7 @@ python3 skill-creator-plus/scripts/validate_skill.py --all ~/.claude/skills --js
 ```
 
 Use `--notas` para incluir as notas (NOTE). Exemplo real, gerado sobre cópias de 4 skills do ARCKHÉ AI:
-[examples/relatorio-arckhe.md](../examples/relatorio-arckhe.md).
+[examples/relatorio-arckhe.md](https://linnoff88-dev.github.io/arckhe-auditar-skills/).
 
 Critério alternativo: em vez das 5 com mais erros, as 5 que você mais usa. Skill de terceiro (HyperFrames,
 Remotion etc.) só se reporta ao autor; corrija as suas.

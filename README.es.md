@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Auditar Skills](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-auditar-skills/guia/es/)
+[![Auditar Skills](https://linnoff88-dev.github.io/arckhe-auditar-skills/guia/)](https://linnoff88-dev.github.io/arckhe-auditar-skills/guia/es/)
 
 > Basado en [robonuggets/skill-creator-plus](https://github.com/robonuggets/skill-creator-plus) (MIT, RoboNuggets). Todo el crédito del validador, de las 46 reglas y de la skill es de RoboNuggets. ARCKHÉ AI agregó la receta, dos scripts y la guía PT/EN/ES.
 
@@ -39,8 +39,8 @@ python3 skill-creator-plus/scripts/validate_skill.py --all ~/.claude/skills --js
 4. **Prueba con y sin** la skill antes de borrar una línea "demasiado prescriptiva".
 5. **Hook** que corre el validador cada vez que se guarda un `SKILL.md` (`scripts/hook_validar.py`, ejemplo de `settings.json`; no viene instalado).
 
-Paso a paso completo, con los comandos y el ejemplo de hook: [docs/receita-arckhe.md](docs/receita-arckhe.md) (en portugués).
-Ejemplo real de informe, sobre copias de cuatro skills de ARCKHÉ AI: [examples/relatorio-arckhe.md](examples/relatorio-arckhe.md) (en portugués).
+Paso a paso completo, con los comandos y el ejemplo de hook: [https://linnoff88-dev.github.io/arckhe-auditar-skills/](https://linnoff88-dev.github.io/arckhe-auditar-skills/) (en portugués).
+Ejemplo real de informe, sobre copias de cuatro skills de ARCKHÉ AI: [https://linnoff88-dev.github.io/arckhe-auditar-skills/](https://linnoff88-dev.github.io/arckhe-auditar-skills/) (en portugués).
 
 ## Instalar la skill
 
@@ -85,8 +85,8 @@ skill-creator-plus/            la skill original de RoboNuggets (MIT); solo camb
   README.md                    el README original, en inglés
 scripts/relatorio.py           ARCKHÉ AI: informe Markdown de las N peores a partir del --json
 scripts/hook_validar.py        ARCKHÉ AI: hook PostToolUse que valida al guardar un SKILL.md
-docs/receita-arckhe.md          ARCKHÉ AI: la receta en cinco pasos (en portugués)
-examples/relatorio-arckhe.md    ARCKHÉ AI: informe real de cuatro skills (en portugués)
+https://linnoff88-dev.github.io/arckhe-auditar-skills/          ARCKHÉ AI: la receta en cinco pasos (en portugués)
+https://linnoff88-dev.github.io/arckhe-auditar-skills/    ARCKHÉ AI: informe real de cuatro skills (en portugués)
 tests/test_validador_ptes.py   ARCKHÉ AI: prueba de los cambios PT/ES del validador
 guia/                          guía PT, EN y ES (GitHub Pages)
 ```

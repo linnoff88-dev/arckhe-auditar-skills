@@ -39,8 +39,8 @@ python3 skill-creator-plus/scripts/validate_skill.py --all ~/.claude/skills --js
 4. **Teste com e sem** a skill antes de apagar linha "prescritiva demais".
 5. **Hook** que roda o validador toda vez que um `SKILL.md` é salvo (`scripts/hook_validar.py`, exemplo de `settings.json`; não vem instalado).
 
-Passo a passo completo, com os comandos e o exemplo de hook: [docs/receita-arckhe.md](docs/receita-arckhe.md).
-Exemplo real de relatório, sobre cópias de quatro skills do ARCKHÉ AI: [examples/relatorio-arckhe.md](examples/relatorio-arckhe.md).
+Passo a passo completo, com os comandos e o exemplo de hook: [https://linnoff88-dev.github.io/arckhe-auditar-skills/](https://linnoff88-dev.github.io/arckhe-auditar-skills/).
+Exemplo real de relatório, sobre cópias de quatro skills do ARCKHÉ AI: [https://linnoff88-dev.github.io/arckhe-auditar-skills/](https://linnoff88-dev.github.io/arckhe-auditar-skills/).
 
 ## Instalar a skill
 
@@ -85,8 +85,8 @@ skill-creator-plus/            a skill original da RoboNuggets (MIT); só o vali
   README.md                    o README original, em inglês
 scripts/relatorio.py           ARCKHÉ AI: relatório Markdown das N piores a partir do --json
 scripts/hook_validar.py        ARCKHÉ AI: hook PostToolUse que valida ao salvar um SKILL.md
-docs/receita-arckhe.md          ARCKHÉ AI: a receita em cinco passos
-examples/relatorio-arckhe.md    ARCKHÉ AI: relatório real de quatro skills
+https://linnoff88-dev.github.io/arckhe-auditar-skills/          ARCKHÉ AI: a receita em cinco passos
+https://linnoff88-dev.github.io/arckhe-auditar-skills/    ARCKHÉ AI: relatório real de quatro skills
 tests/test_validador_ptes.py   ARCKHÉ AI: teste das mudanças PT/ES no validador
 guia/                          guia PT, EN e ES (GitHub Pages)
 ```

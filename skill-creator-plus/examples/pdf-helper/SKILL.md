@@ -33,4 +33,4 @@ with pdfplumber.open("file.pdf") as pdf:
 
 TODO: add merge instructions.
 
-See [reference/advanced.md](reference/advanced.md) for advanced use and [reference/api.md](reference/api.md) for the API. Old notes are in [notes.md](notes.md).
+See [reference/advanced.md](reference/advanced.md) for advanced use and [reference/api.md](reference/api.md) for the API. Old notes are in [https://linnoff88-dev.github.io/arckhe-auditar-skills/](https://linnoff88-dev.github.io/arckhe-auditar-skills/).
